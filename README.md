@@ -23,6 +23,6 @@ I use AI for code analysis, test development and automation. Reports distinguish
 - [FastMCP / MCP SDK](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study): SSE error propagation and local verification of a proposed upstream fix.
 - [Learn with GenAI](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study): application resource-cleanup bug, local patch and regression tests.
 
-Open to remote AI security / AppSec roles and contract research.
+Open to remote AI security 
 
 [Telegram](https://t.me/ETHkeedz1) · [Email](mailto:keedzyone@gmail.com)
