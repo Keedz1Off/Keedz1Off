@@ -1,28 +1,38 @@
-# Keedz1 | AI Agent Security & DevSecOps
+# Stefan Somin
 
-I review security boundaries in AI agents, MCP integrations and tool-enabled applications. My background is in Web3 security: smart contracts, bridge flows and accounting invariants.
+**AI-agent security · application security · Python testing**
 
-**Method:** map the flow → define invariants → build test scenarios → inspect results → verify fixes.
+I investigate permissions, tool calls, shared state and resource lifecycles in small, controlled experiments. My work connects application rules to scenarios, independent observations and regression checks.
 
-I use AI for code analysis, test development and automation. Reports distinguish confirmed behavior, security impact and remaining gaps.
+## Start here
 
-## Web3
+| Area | Open |
+| --- | --- |
+| **MatrixBound — my testing workflow** | [Main guide](https://github.com/Keedz1Off/MatrixBound) · [Объяснение по-русски](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/START-RU.md) |
+| **AI-agent security & AppSec cases** | [What was actually found, reproduced or deliberately seeded](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/CASES.md) |
+| **Infrastructure / DevSecOps** | [Separate learning plan — exercises planned](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/INFRASTRUCTURE.md) |
+| **Programming Practice** | [My own implementation exercises — new scaffold](https://github.com/Keedz1Off/programming-practice) |
+| **Web3 background** | [Earlier case collection](https://github.com/Keedz1Off/web3-security-portfolio) |
 
-- [Voxel Bench — ETHOnline 2026](https://github.com/Keedz1Off/voxel-bench-sr01-case-study): project participation and the publicly credited SR-01 recipe-authorship finding; the team implemented the fix.
-- [Web3 case collection](https://github.com/Keedz1Off/web3-security-portfolio): smart-contract assessment notes and evidence.
+## Selected work
 
-## AppSec
+| Case | Recorded contribution |
+| --- | --- |
+| [FastMCP / MCP SDK](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/main/GUIDE.md) | Reproduced a known client error-handling bug and checked a proposed upstream fix. |
+| [Browser Use](https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/main/GUIDE.md) | Recorded a navigation-policy error alongside a request at the excluded owned receiver. |
+| [Learn with GenAI](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/main/GUIDE.md) | Investigated retained SQLite resources and checked a local cleanup patch with the same nine regression tests. |
+| [Voxel Bench SR-01](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/main/GUIDE.md) | Publicly acknowledged Web3 recipe-authorship finding, fixed upstream. |
 
-- [FastAPI mutation benchmark](https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark): an independent static auditor identified all five deliberately introduced defects. Attack scenarios were not validated over HTTP.
-- [AppSec boundary workflow](https://github.com/Keedz1Off/AboutMe#appsec-boundary-workflow) covers FastAPI route bindings, ownership, input validation and token revocation. **14 tests passed on GitHub Actions.** The workflow saves evidence from pytest and Semgrep and can package it on manual runs.
+The [full catalog](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/CASES.md) separates findings, known-bug reproductions, synthetic integration failures and educational faults. Each project explains whether its CI runs application code or checks saved historical evidence.
 
-## AI Agent Security
+## How I work
 
-- [LangGraph testing pipeline](https://github.com/Keedz1Off/langgraph-pipeline-case-study) — how a local integration test goes from a security invariant to a pytest result, with a 22-property matrix and recorded outcomes.
-- [Browser Use](https://github.com/Keedz1Off/browser-use-agent-security-case-study): navigation-policy behavior; security impact remains unconfirmed.
-- [FastMCP / MCP SDK](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study): SSE error propagation and local verification of a proposed upstream fix.
-- [Learn with GenAI](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study): application resource-cleanup bug, local patch and regression tests.
+Read the relevant code → map a boundary → state an invariant → design normal and negative scenarios → run the scoped experiment → check actual effects → preserve evidence and limits.
 
-Open to remote AI security 
+AI assists with source review, scenario design and drafts. I check suggestions against code and observations and record fix provenance. MatrixBound documents my workflow; [credits and influences](https://github.com/Keedz1Off/MatrixBound/blob/main/CREDITS.md) include Sera5imSec and established testing practices.
 
-[Telegram](https://t.me/ETHkeedz1) · [Email](mailto:keedzyone@gmail.com)
+## Work with me
+
+Based in Lleida, Spain. Open to paid remote projects and early-career opportunities in AI-agent testing, API authorization and Python security automation.
+
+[GitHub](https://github.com/Keedz1Off) · [Telegram](https://t.me/ETHkeedz1) · [Email](mailto:keedzyone@gmail.com)
