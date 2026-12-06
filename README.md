@@ -22,15 +22,7 @@ Infrastructure permissions, network boundaries and secrets. **Planned adaptation
 
 [Cloud / DevSecOps workflow](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/AREAS.en.md#cloud-security-devsecops)
 
-## 3. Azure Security
-
-Identity, RBAC, resource access and network restrictions. **Planned adaptation.**
-
-**Identity & resource → access rule → allowed/denied requests → observed effects.**
-
-[Azure workflow](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/AREAS.en.md#azure-security)
-
-## 4. AppSec / AI-agent Security
+## 3. AppSec / AI-agent Security
 
 API authorization, tool permissions, state and resource lifecycles. Existing case studies.
 
