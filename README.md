@@ -4,25 +4,44 @@
 
 I test permissions, tool calls, shared state and resource lifecycles. AI helps with code review and test planning; I verify the results.
 
-## MatrixBound
+**[MatrixBound](https://github.com/Keedz1Off/MatrixBound)** is my testing method across these areas: define a rule, test it and check the actual effects. The target and observations change with each adaptation.
 
-My testing workflow for **AppSec and AI-agent security**: define the rule, try normal and negative scenarios, then check the actual effects.
+## 1. Programming Practice
 
-[Explore MatrixBound](https://github.com/Keedz1Off/MatrixBound) · [Method](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/METHOD.en.md) · [По-русски](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/START-RU.md)
+My practice writing Python security tests. Exercises are in progress.
 
-## Selected work
+**Rule → test → assertion → regression.**
 
-- **[FastMCP / MCP SDK](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/main/GUIDE.md)** — reproduced a known client error-handling bug and checked a proposed upstream fix.
-- **[Browser Use](https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/main/GUIDE.md)** — directly tested a navigation-policy mismatch: the tool reported a block, but the owned receiver recorded a request.
-- **[Learn with GenAI](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/main/GUIDE.md)** — investigated retained SQLite resources and checked a local cleanup patch with the same nine regression tests.
-- **[Voxel Bench SR-01](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/main/GUIDE.md)** — publicly acknowledged Web3 recipe-authorship finding, fixed upstream.
+[Practice repository](https://github.com/Keedz1Off/programming-practice) · [How I use MatrixBound](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/AREAS.en.md#programming-practice)
 
-[All cases and limits](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/CASES.en.md) · [Credits and influences](https://github.com/Keedz1Off/MatrixBound/blob/main/CREDITS.en.md)
+## 2. Cloud Security / DevSecOps
 
-Each case states whether CI runs code or checks saved evidence.
+Infrastructure permissions, network boundaries and secrets. **Planned adaptation.**
+
+**Infrastructure plan → rule → isolated check → CI gate.**
+
+[Cloud / DevSecOps workflow](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/AREAS.en.md#cloud-security-devsecops)
+
+## 3. Azure Security
+
+Identity, RBAC, resource access and network restrictions. **Planned adaptation.**
+
+**Identity & resource → access rule → allowed/denied requests → observed effects.**
+
+[Azure workflow](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/AREAS.en.md#azure-security)
+
+## 4. AppSec / AI-agent Security
+
+API authorization, tool permissions, state and resource lifecycles. Existing case studies.
+
+**Boundary → invariant → normal/negative scenarios → actual effects → regression.**
+
+[AppSec / agent workflow](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/AREAS.en.md#appsec-ai-agent-security) · [Cases and results](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/CASES.en.md)
+
+Each case states whether CI runs code or checks saved evidence. [Credits](https://github.com/Keedz1Off/MatrixBound/blob/main/CREDITS.en.md).
 
 ## Connect
 
 Lleida, Spain · Paid remote projects · Up to 20 hours/week
 
-[Email](mailto:keedzyone@gmail.com) · [Telegram](https://t.me/ETHkeedz1) · [More about my work](https://github.com/Keedz1Off/AboutMe)
+[Email](mailto:keedzyone@gmail.com) · [Telegram](https://t.me/ETHkeedz1) · [About my work](https://github.com/Keedz1Off/AboutMe) · [По-русски](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/AREAS.md)
