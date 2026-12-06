@@ -2,37 +2,32 @@
 
 **AI-agent security · application security · Python testing**
 
-I investigate permissions, tool calls, shared state and resource lifecycles in small, controlled experiments. My work connects application rules to scenarios, independent observations and regression checks.
+I test permissions, tool calls, shared state and resource lifecycles with Python.
 
 ## Start here
 
-| Area | Open |
-| --- | --- |
-| **MatrixBound — my testing workflow** | [Main guide](https://github.com/Keedz1Off/MatrixBound) · [Объяснение по-русски](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/START-RU.md) |
-| **AI-agent security & AppSec cases** | [What was actually found, reproduced or deliberately seeded](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/CASES.md) |
-| **Infrastructure / DevSecOps** | [Separate learning plan — exercises planned](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/INFRASTRUCTURE.md) |
-| **Programming Practice** | [My own implementation exercises — new scaffold](https://github.com/Keedz1Off/programming-practice) |
-| **Web3 background** | [Earlier case collection](https://github.com/Keedz1Off/web3-security-portfolio) |
+- **[MatrixBound](https://github.com/Keedz1Off/MatrixBound)** — my testing workflow for AppSec and AI-agent security. [Method](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/METHOD.en.md) · [По-русски](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/START-RU.md) · [Case studies](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/CASES.en.md).
+- **[Infrastructure / DevSecOps](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/INFRASTRUCTURE.en.md)** — separate learning plan; exercises planned.
+- **[Programming Practice](https://github.com/Keedz1Off/programming-practice)** — scaffold for my own implementation exercises.
+- **[Web3 background](https://github.com/Keedz1Off/web3-security-portfolio)** — earlier case collection.
 
 ## Selected work
 
-| Case | Recorded contribution |
-| --- | --- |
-| [FastMCP / MCP SDK](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/main/GUIDE.md) | Reproduced a known client error-handling bug and checked a proposed upstream fix. |
-| [Browser Use](https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/main/GUIDE.md) | Recorded a navigation-policy error alongside a request at the excluded owned receiver. |
-| [Learn with GenAI](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/main/GUIDE.md) | Investigated retained SQLite resources and checked a local cleanup patch with the same nine regression tests. |
-| [Voxel Bench SR-01](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/main/GUIDE.md) | Publicly acknowledged Web3 recipe-authorship finding, fixed upstream. |
+- **[FastMCP / MCP SDK](https://github.com/Keedz1Off/fastmcp-auth-state-sse-case-study/blob/main/GUIDE.md)** — reproduced a known client error-handling bug and checked a proposed upstream fix.
+- **[Browser Use](https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/main/GUIDE.md)** — directly tested a navigation-policy mismatch: the tool reported a block, but the owned receiver recorded a request.
+- **[Learn with GenAI](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/main/GUIDE.md)** — investigated retained SQLite resources and checked a local cleanup patch with the same nine regression tests.
+- **[Voxel Bench SR-01](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/main/GUIDE.md)** — publicly acknowledged Web3 recipe-authorship finding, fixed upstream.
 
-The [full catalog](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/CASES.md) separates findings, known-bug reproductions, synthetic integration failures and educational faults. Each project explains whether its CI runs application code or checks saved historical evidence.
+Each case states its scope and whether CI runs code or checks saved evidence.
 
 ## How I work
 
-Read the relevant code → map a boundary → state an invariant → design normal and negative scenarios → run the scoped experiment → check actual effects → preserve evidence and limits.
+Code → trust boundary → invariant → normal and negative scenarios → experiment → evidence → regression checks.
 
-AI assists with source review, scenario design and drafts. I check suggestions against code and observations and record fix provenance. MatrixBound documents my workflow; [credits and influences](https://github.com/Keedz1Off/MatrixBound/blob/main/CREDITS.md) include Sera5imSec and established testing practices.
+AI helps with source review and test planning; I verify the results. [Credits and influences](https://github.com/Keedz1Off/MatrixBound/blob/main/CREDITS.en.md) include Sera5imSec and established testing practices.
 
 ## Work with me
 
-Based in Lleida, Spain. Open to paid remote projects and early-career opportunities in AI-agent testing, API authorization and Python security automation.
+Based in Lleida, Spain. Open to paid remote projects and roles in AI-agent testing, API authorization and Python security automation.
 
 [GitHub](https://github.com/Keedz1Off) · [Telegram](https://t.me/ETHkeedz1) · [Email](mailto:keedzyone@gmail.com)
