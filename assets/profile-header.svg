@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Stefan Somin</title>
+  <desc id="desc">Application security and AI-agent security</desc>
+  <rect width="1200" height="260" rx="16" fill="#101010"/>
+  <g fill="#f7f7f7" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="56" y="119" font-size="78" font-weight="650" letter-spacing="-2">Stefan Somin</text>
+    <text x="59" y="184" font-size="34" font-weight="400">AppSec / AI-agent security</text>
+  </g>
+  <path d="M59 220H1141" fill="none" stroke="#5d5d5d" stroke-width="1"/>
+</svg>

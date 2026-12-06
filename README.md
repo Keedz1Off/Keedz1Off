@@ -1,15 +1,14 @@
-# Stefan Somin
+![Stefan Somin — AppSec and AI-agent security](assets/profile-header.svg)
 
-**AI-agent security · application security · Python testing**
+`Python` · `pytest` · `GitHub Actions`
 
-I test permissions, tool calls, shared state and resource lifecycles with Python.
+I test permissions, tool calls, shared state and resource lifecycles. AI helps with code review and test planning; I verify the results.
 
-## Start here
+## MatrixBound
 
-- **[MatrixBound](https://github.com/Keedz1Off/MatrixBound)** — my testing workflow for AppSec and AI-agent security. [Method](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/METHOD.en.md) · [По-русски](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/START-RU.md) · [Case studies](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/CASES.en.md).
-- **[Infrastructure / DevSecOps](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/INFRASTRUCTURE.en.md)** — separate learning plan; exercises planned.
-- **[Programming Practice](https://github.com/Keedz1Off/programming-practice)** — scaffold for my own implementation exercises.
-- **[Web3 background](https://github.com/Keedz1Off/web3-security-portfolio)** — earlier case collection.
+My testing workflow for **AppSec and AI-agent security**: define the rule, try normal and negative scenarios, then check the actual effects.
+
+[Explore MatrixBound](https://github.com/Keedz1Off/MatrixBound) · [Method](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/METHOD.en.md) · [По-русски](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/START-RU.md)
 
 ## Selected work
 
@@ -18,16 +17,12 @@ I test permissions, tool calls, shared state and resource lifecycles with Python
 - **[Learn with GenAI](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/main/GUIDE.md)** — investigated retained SQLite resources and checked a local cleanup patch with the same nine regression tests.
 - **[Voxel Bench SR-01](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/main/GUIDE.md)** — publicly acknowledged Web3 recipe-authorship finding, fixed upstream.
 
-Each case states its scope and whether CI runs code or checks saved evidence.
+[All cases and limits](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/CASES.en.md) · [Credits and influences](https://github.com/Keedz1Off/MatrixBound/blob/main/CREDITS.en.md)
 
-## How I work
+Each case states whether CI runs code or checks saved evidence.
 
-Code → trust boundary → invariant → normal and negative scenarios → experiment → evidence → regression checks.
+## Connect
 
-AI helps with source review and test planning; I verify the results. [Credits and influences](https://github.com/Keedz1Off/MatrixBound/blob/main/CREDITS.en.md) include Sera5imSec and established testing practices.
+Lleida, Spain · Paid remote projects · Up to 20 hours/week
 
-## Work with me
-
-Based in Lleida, Spain. Open to paid remote projects and roles in AI-agent testing, API authorization and Python security automation.
-
-[GitHub](https://github.com/Keedz1Off) · [Telegram](https://t.me/ETHkeedz1) · [Email](mailto:keedzyone@gmail.com)
+[Email](mailto:keedzyone@gmail.com) · [Telegram](https://t.me/ETHkeedz1) · [More about my work](https://github.com/Keedz1Off/AboutMe)
