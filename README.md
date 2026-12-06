@@ -1,4 +1,4 @@
-![Stefan Somin — AppSec and AI-agent security](assets/profile-header.svg)
+
 
 `Python` · `pytest` · `GitHub Actions`
 
