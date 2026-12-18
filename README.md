@@ -4,7 +4,7 @@
 
 I test permissions, tool calls, shared state and resource lifecycles. AI helps with code review and test planning; I verify the results.
 
-**[MatrixBound Demo](https://github.com/Keedz1Off/AboutMe/blob/main/demos/MatrixBound-demo/README.md)** shows how I turn security rules into repeatable tests and compare observations.
+**[MatrixBound Demo](https://github.com/Keedz1Off/MatrixBound-demo)** shows how I turn security rules into repeatable tests and compare observations.
 
 ## 1. Programming Practice
 
@@ -26,7 +26,7 @@ API authorization, tool permissions, state and resource lifecycles. Existing cas
 
 **Boundary → invariant → normal/negative scenarios → actual effects → regression.**
 
-[FastMCP example](https://github.com/Keedz1Off/AboutMe/blob/main/demos/fastmcp-case-demo/README.md) · [Case summaries](https://github.com/Keedz1Off/AboutMe/blob/main/demos/MatrixBound-demo/README.md#case-studies)
+[FastMCP example](https://github.com/Keedz1Off/fastmcp-case-demo) · [Case summaries](https://github.com/Keedz1Off/MatrixBound-demo#case-studies)
 
 The public summaries describe recorded results. [Credits](https://github.com/Keedz1Off/AboutMe/blob/main/demos/MatrixBound-demo/README.md#credits).
 
