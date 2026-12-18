@@ -1,37 +1,22 @@
+# Stefan Somin
 
+**AI-agent security · AppSec · Python · GitHub Actions**
 
-`Python` · `pytest` · `GitHub Actions`
+I build CI pipelines for security testing. I focus on tool permissions, API authorization, and what changes when a request runs.
 
-I test permissions, tool calls, shared state and resource lifecycles. AI helps with code review and test planning; I verify the results.
+## Start here
 
-**[MatrixBound Demo](https://github.com/Keedz1Off/MatrixBound-demo)** shows how I turn security rules into repeatable tests and compare observations.
+- **FastMCP demo.** A client calls a tool with and without read permission. The tests check the response and whether the tool ran. [Run it](https://github.com/Keedz1Off/fastmcp-case-demo) · [Passing CI run](https://github.com/Keedz1Off/fastmcp-case-demo/actions/runs/50319572222)
+- **MatrixBound.** My workflow for turning a security rule into a regression test, with five case studies. [Explore the portfolio](https://github.com/Keedz1Off/MatrixBound-demo)
 
-## 1. Programming Practice
+## Areas of work
 
-My practice writing Python security tests. Exercises are in progress.
+1. **Programming Practice.** Python tests for client responses and tool execution. [Example tests](https://github.com/Keedz1Off/fastmcp-case-demo/blob/main/test_demo.py) · [Practice notes](https://github.com/Keedz1Off/programming-practice)
+2. **Cloud Security / DevSecOps.** GitHub Actions runs the demo's checks. My planned cloud work covers infrastructure permissions and network boundaries. [CI workflow](https://github.com/Keedz1Off/fastmcp-case-demo/blob/main/.github/workflows/checks.yml)
+3. **AppSec / AI-agent security.** Case studies on tool permissions, application state, and resource cleanup. [Case studies](https://github.com/Keedz1Off/MatrixBound-demo#case-studies)
 
-**Rule → test → assertion → regression.**
+## Contact
 
-[Practice repository](https://github.com/Keedz1Off/programming-practice) · [Testing practice](https://github.com/Keedz1Off/AboutMe/blob/main/demos/MatrixBound-demo/README.md#programming-practice)
-
-## 2. Cloud Security / DevSecOps
-
-Infrastructure permissions, network boundaries and secrets. **Planned adaptation.**
-
-**Infrastructure plan → rule → isolated check → CI gate.**
-
-## 3. AppSec / AI-agent Security
-
-API authorization, tool permissions, state and resource lifecycles. Existing case studies.
-
-**Boundary → invariant → normal/negative scenarios → actual effects → regression.**
-
-[FastMCP example](https://github.com/Keedz1Off/fastmcp-case-demo) · [Case summaries](https://github.com/Keedz1Off/MatrixBound-demo#case-studies)
-
-The public summaries describe recorded results. [Credits](https://github.com/Keedz1Off/AboutMe/blob/main/demos/MatrixBound-demo/README.md#credits).
-
-## Connect
-
-Lleida, Spain · Paid remote projects · Up to 20 hours/week
+Lleida, Spain · Available for paid remote projects up to 20 hours/week.
 
 [Email](mailto:keedzyone@gmail.com) · [Telegram](https://t.me/ETHkeedz1) · [About my work](https://github.com/Keedz1Off/AboutMe)
