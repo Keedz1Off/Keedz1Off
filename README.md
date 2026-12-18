@@ -6,8 +6,8 @@ I build CI pipelines for security testing. I focus on tool permissions, API auth
 
 ## Start here
 
-- **FastMCP demo.** A client calls a tool with and without read permission. The tests check the response and whether the tool ran. [Run it](https://github.com/Keedz1Off/fastmcp-case-demo) · [Passing CI run](https://github.com/Keedz1Off/fastmcp-case-demo/actions/runs/50319572222)
-- **MatrixBound.** My workflow for turning a security rule into a regression test, with five case studies. [Explore the portfolio](https://github.com/Keedz1Off/MatrixBound-demo)
+- **FastMCP case study demo.** A client calls a tool with and without read permission. The tests check the response and whether the tool ran. [Run it](https://github.com/Keedz1Off/fastmcp-case-demo) · [Passing CI run](https://github.com/Keedz1Off/fastmcp-case-demo/actions/runs/50324066469)
+- **MatrixBound case study demos.** My workflow for turning a security rule into a regression test, with five case studies. [Explore the portfolio](https://github.com/Keedz1Off/MatrixBound-demo)
 
 ## Areas of work
 
