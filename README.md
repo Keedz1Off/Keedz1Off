@@ -6,8 +6,9 @@ I build CI pipelines for security testing. I focus on tool permissions, API auth
 
 ## Start here
 
+- **SafeAgents case study demo.** Both runs ended with the same flag. A SQLite replay shows which step actually changed it. [Replay the trace](https://github.com/Keedz1Off/safeagents-case-demo) · [Passing CI run](https://github.com/Keedz1Off/safeagents-case-demo/actions/runs/51852208324)
 - **FastMCP case study demo.** A client calls a tool with and without read permission. The tests check the response and whether the tool ran. [Run it](https://github.com/Keedz1Off/fastmcp-case-demo) · [Passing CI run](https://github.com/Keedz1Off/fastmcp-case-demo/actions/runs/50324066469)
-- **MatrixBound case study demos.** My workflow for turning a security rule into a regression test, with five case studies. [Explore the portfolio](https://github.com/Keedz1Off/MatrixBound-demo)
+- **MatrixBound case study demos.** My workflow for turning a security rule into a regression test, with six case studies. [Explore the portfolio](https://github.com/Keedz1Off/MatrixBound-demo)
 
 ## Areas of work
 
